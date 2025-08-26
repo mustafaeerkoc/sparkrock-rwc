@@ -1,0 +1,20 @@
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "staging"
+project_name = "analytics-dashboard"
+
+# Domain and SSL
+domain_name = "analytics.yourdomain.com"
+certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/your-certificate-id"
+
+# Authentication
+basic_auth_user = "admin"
+basic_auth_password = "your-secure-password-here"
+
+# Monitoring
+alert_email = "admin@yourdomain.com"
+
+# Network Configuration (optional - uses defaults if not specified)
+vpc_cidr = "10.0.0.0/16"
+private_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+public_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24"]
